@@ -1,4 +1,46 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+/* Все переменные проекта. Тёмная тема — основная */
+:root {
+  /* шрифт */
+  --main-font-family: "IBM Plex Mono", monospace;
+  --regular-font-weight: 400;
+  --bold-font-weight: 700;
+  --main-font-size: 18px;
+  --title-line-height: 130%;
+
+  /* отступы и размеры */
+  --gap: 10px;
+  --page-gap: 10px;
+  --section-gap: 50px;
+  --section-margin-top: 40px;
+  --section-min-height: 668px;
+  --decore-size: 25px;
+  --corner-border: 1px solid var(--decor-color);
+
+  /* цвета тёмной темы */
+  --background-color: #000028;
+  --background-image: url("../images/cover-image-dark.png");
+  --title-color: #db00ff;
+  --accent-color: #ff0070;
+  --title-decor-color: #000028;
+  --decor-color: #ff0070;
+  --accent-color-hover: rgb(255 0 112 / 40%);
+  --section-title-color: #ff0070;
+  --card-text-color: #f0b2ce;
+}
+
+/* планшет */
+@media (width >= 768px) {
+  :root {
+    --page-gap: 20px;
+    --section-gap: 80px;
+    --section-margin-top: 60px;
+    --section-min-height: 1024px;
+  }
+}
+
+/* компьютер */
+@media (width >= 1024px) {
+  :root {
+    --section-min-height: 768px;
+  }
+}

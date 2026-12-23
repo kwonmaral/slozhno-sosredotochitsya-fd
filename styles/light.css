@@ -1,12 +1,35 @@
-/*
-  Специально для светлой темы при наличии класса.
-  Здесь окажутся стили, которые нужно переопределить принудительно,
-  переключая тему
-*/
-
+/* Светлая тема: кнопка «День» */
 :root.theme-light {
-  /* сохраните этот селектор в приведённом виде.
-    Так стили написанные ниже будут иметь больший вес,
-    чем стили в медиазапросе предпочтений пользователя
-  */
+  --background-color: #fff1f7;
+  --background-image: url("../images/cover-image-light.png");
+  --title-color: #ffc2e6;
+  --accent-color: #ff8dcb;
+  --title-decor-color: #353430;
+  --decor-color: #353430;
+  --accent-color-hover: rgb(53 52 48 / 40%);
+  --section-title-color: #353430;
+  --card-text-color: #353430;
+}
+
+.theme-light .header__lamp-text {
+  display: none;
+}
+
+/* Кнопка «Авто», если в системе светлая тема */
+@media (prefers-color-scheme: light) {
+  :root {
+    --background-color: #fff1f7;
+    --background-image: url("../images/cover-image-light.png");
+    --title-color: #ffc2e6;
+    --accent-color: #ff8dcb;
+    --title-decor-color: #353430;
+    --decor-color: #353430;
+    --accent-color-hover: rgb(53 52 48 / 40%);
+    --section-title-color: #353430;
+    --card-text-color: #353430;
+  }
+
+  .header__lamp-text {
+    display: none;
+  }
 }
