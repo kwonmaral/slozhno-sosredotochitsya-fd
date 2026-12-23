@@ -258,7 +258,7 @@
 
   .gallery {
     grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: 260px 315px 433px;
+    grid-template-rows: 194px 229px 319px;
   }
 
   .sunset_image {
@@ -307,6 +307,11 @@
 
   .section__title + * {
     grid-column: span 2;
+  }
+
+
+  .gallery {
+    grid-template-rows: 260px 315px 433px;
   }
 
   .reasons .section__card-list {
